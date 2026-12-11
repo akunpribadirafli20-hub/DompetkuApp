@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masuk • Apih</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-visual">
+      <div class="brand brand-light"><span class="brand-mark">A</span> Apih</div>
+      <div class="visual-copy"><span class="eyebrow">FINANCIAL CLARITY, EVERY DAY</span><h1>Kenali uangmu.<br><em>Kendalikan</em> masa depanmu.</h1><p>Catat setiap langkah, pahami kebiasaan, dan bangun kondisi keuangan yang lebih sehat.</p></div>
+      <div class="visual-foot">Your money, thoughtfully managed.</div>
+    </section>
+    <section class="auth-form-wrap">
+      <div class="auth-form">
+        <div class="brand"><span class="brand-mark">F</span> finora</div>
+        <span class="eyebrow">SELAMAT DATANG KEMBALI</span>
+        <h2>Masuk ke akunmu</h2><p class="muted">Lanjutkan perjalanan finansialmu hari ini.</p>
+        <div id="auth-alert" class="alert hidden" role="alert"></div>
+        <form id="login-form">
+          <label for="email">Alamat email</label><input id="email" name="email" type="email" placeholder="nama@email.com" required autocomplete="email">
+          <label for="password">Password</label><input id="password" name="password" type="password" placeholder="Minimal 8 karakter" required autocomplete="current-password">
+          <button class="btn btn-primary btn-full" type="submit">Masuk <span>→</span></button>
+        </form>
+        <p class="auth-switch">Belum punya akun? <a href="#" id="show-register">Daftar sekarang</a></p>
+        <form id="register-form" class="hidden">
+          <label for="reg-name">Nama lengkap</label><input id="reg-name" name="name" placeholder="Nama kamu" required minlength="2" maxlength="80" autocomplete="name">
+          <label for="reg-email">Alamat email</label><input id="reg-email" name="email" type="email" placeholder="nama@email.com" required autocomplete="email">
+          <label for="reg-password">Password</label><input id="reg-password" name="password" type="password" placeholder="Minimal 8 karakter" required minlength="8" autocomplete="new-password">
+          <button class="btn btn-primary btn-full" type="submit">Buat akun <span>→</span></button>
+          <p class="auth-switch">Sudah punya akun? <a href="#" id="show-login">Masuk</a></p>
+        </form>
+        <p class="tiny-note">Data keuanganmu disimpan pada database lokal aplikasi ini.</p>
+      </div>
+    </section>
+  </main>
+  <script src="/js/auth.js"></script>
+</body></html>
